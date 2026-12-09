@@ -334,8 +334,6 @@ html:not(.js) #loader{ display:none; }   /* ohne JS keinen Loader */
 .timeline .what{ min-width:0; overflow-wrap:break-word; }
 .timeline .what strong{ display:block; font-family:var(--disp); font-size:1.15rem; text-transform:uppercase; letter-spacing:.01em; }
 .timeline .what span{ opacity:.72; font-size:.9rem; }
-.timeline .photo-groups{ margin:.45rem 0 0; padding-inline-start:1.4em; font-size:.9rem; line-height:1.45; }
-.timeline .photo-groups li + li{ margin-top:.25rem; }
 
 /* Adresse + Lodging */
 .address{ font-family:var(--disp); font-size:1.6rem; line-height:1.1; margin:.8rem 0; color:#fff; text-transform:uppercase; }
